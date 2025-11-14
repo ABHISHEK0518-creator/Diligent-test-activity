@@ -1,0 +1,13 @@
+campaign_id,channel,target_segment,budget,conversions,start_date,end_date
+CMP200,affiliate,growth,36810,1522,2025-07-09,2025-12-16
+CMP201,paid_search,value,32021,992,2025-05-24,2025-12-28
+CMP202,influencer,deal-seeker,39749,1494,2025-08-11,2025-12-24
+CMP203,paid_search,deal-seeker,71186,1532,2025-05-26,2025-12-19
+CMP204,influencer,influencer,53487,472,2025-09-19,2025-12-29
+CMP205,affiliate,growth,22968,389,2025-09-14,2025-12-03
+CMP206,affiliate,influencer,26709,768,2025-08-14,2025-11-26
+CMP207,influencer,influencer,63519,370,2025-06-23,2025-11-24
+CMP208,social,growth,17784,949,2025-09-13,2025-12-20
+CMP209,affiliate,deal-seeker,73315,854,2025-09-25,2025-12-22
+CMP210,influencer,growth,67804,968,2025-07-22,2025-11-29
+CMP211,paid_search,influencer,74116,831,2025-09-29,2025-12-20
